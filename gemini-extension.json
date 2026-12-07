@@ -1,0 +1,13 @@
+{
+  "name": "axis",
+  "version": "1.0.0",
+  "description": "Ask about your training and physique: workouts, lifts over time, body-fat and measurement trends, symmetry, food totals. Your own aXis data, read-only; connect with a one-time code from the aXis app. By Adelyons.",
+  "mcpServers": {
+    "axis": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/axis/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
